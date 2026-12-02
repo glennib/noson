@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3](https://github.com/glennib/noson/compare/v0.2.2...v0.2.3) - 2026-12-02
+
+### Fixed
+
+- *(deps)* update jiff to 1.x
+
+### Other
+
+- build jsonschema without remote-ref resolution
+- *(deps)* update jsonschema to 0.64
+- *(deps)* update lockfile dependencies
+
 ## [0.2.2](https://github.com/glennib/noson/compare/v0.2.1...v0.2.2) - 2026-08-08
 
 ### Added
