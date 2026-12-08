@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.4](https://github.com/glennib/noson/compare/v0.2.3...v0.2.4) - 2026-12-08
+
+### Other
+
+- *(deps)* update rust crate jsonschema to 0.65.0
+- *(deps)* update rust crate serde_json to v1.0.157
+
 ## [0.2.3](https://github.com/glennib/noson/compare/v0.2.2...v0.2.3) - 2026-12-02
 
 ### Fixed
