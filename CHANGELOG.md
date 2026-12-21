@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.5](https://github.com/glennib/noson/compare/v0.2.4...v0.2.5) - 2026-12-21
+
+### Other
+
+- *(deps)* update rust crate jsonschema to 0.67.0
+- Merge pull request #46 from glennib/renovate/rand-0.x-lockfile
+- *(deps)* update rust crate rand to v0.10.5
+- *(deps)* update rust crate jiff to v1.1.1
+
 ## [0.2.4](https://github.com/glennib/noson/compare/v0.2.3...v0.2.4) - 2026-12-08
 
 ### Other
